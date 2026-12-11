@@ -1,5 +1,9 @@
 # Retinal Vessel Segmentation (DRIVE) — U-Net + FastAPI
 
+[![CI](https://github.com/LSaiko/Reti-ves-seg/actions/workflows/ci.yml/badge.svg)](https://github.com/LSaiko/Reti-ves-seg/actions/workflows/ci.yml)
+[![Python 3.11](https://img.shields.io/badge/python-3.11-22d3ee)](.github/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Segment blood vessels in retinal fundus images with a PyTorch U-Net (pretrained
 ResNet34 encoder), a 2-channel CLAHE + Frangi input, trained and evaluated on
 the **DRIVE** dataset, and served through a FastAPI endpoint that returns the

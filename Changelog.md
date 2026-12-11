@@ -3,6 +3,7 @@
 Newest first; dates from git history.
 
 ## Unreleased (branch `docs/claude-docs-and-model-cards`)
+- Docs: add CI status, Python version and license badges to the top of `README.md`.
 - Docs: add `CLAUDE.md`, `overview_architecture.md`, `MODEL_CARD.md`, this changelog.
 
 ## 2026-09-13
